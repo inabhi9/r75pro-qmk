@@ -25,7 +25,7 @@
 #define HS_LBACK_TIMEOUT                  (30 * 1000)
 #define HS_PAIR_TIMEOUT                   (30 * 1000) // bt
 #define HS_PAIR_TIMEOUT1                  (30 * 1000) // 2.4g
-#define HS_SLEEP_TIMEOUT                  (60 * 60000)  //(6 * 60000) 
+#define HS_SLEEP_TIMEOUT                  LPWR_TIMEOUT  //(6 * 60000) 
 #define HS_WIRESS_SLEEP_TIME              (60)  // �����豸�������ʱ�䣺1~30min
 
 enum modeio_mode {
